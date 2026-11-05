@@ -4,7 +4,7 @@
 ```typescript
 const konstantin: Person = {
   "fullName": "Konstantin Ay",
-  "age": 30,
+  "age": 31,
   "city": "Gothenburg, Sweden",
   "company": "Way",
   "developerType": DeveloperType.FullStack,
